@@ -9,7 +9,7 @@
 7. Then I ran `git push -u origin main` to push the new code and set the correct upstream
 8. Turning back to GitHub, I turned on Dependabot alerts, in Settings > Security and Analysis
 9. I then went to Settings > Branches and added a series of "Branch Protection Rules"
- * Require pull request reviews before merging
- * Require status checks to pass before merging
- * Require branches to be up to date before merging
+   * Require pull request reviews before merging
+   * Require status checks to pass before merging
+   * Require branches to be up to date before merging
 
