@@ -16,5 +16,6 @@
 11. I added it as a required status check
 12. I added dependabot.yml, dependabot configuration
 13. I set up the template files
+14. I set up a stub publish workflow (that doesn't run the npm publush command)
 
 
