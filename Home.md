@@ -12,4 +12,6 @@
    * Require pull request reviews before merging
    * Require status checks to pass before merging
    * Require branches to be up to date before merging
+10. I created codeql-analysis.yml
+
 
