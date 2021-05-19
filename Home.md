@@ -13,5 +13,7 @@
    * Require status checks to pass before merging
    * Require branches to be up to date before merging
 10. I created codeql-analysis.yml
+11. I added it as a required status check
+12. I set up the template files
 
 
